@@ -88,6 +88,7 @@ def live_receipt():
 
 
 def valid(receipt):
+    """Gate format: UTF-8 text, 1 to 400 characters, not only space."""
     return (
         isinstance(receipt, str)
         and 1 <= len(receipt) <= 400

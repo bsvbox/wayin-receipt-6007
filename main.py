@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Play Run by Nobody's wayin game end to end and write the receipt.
+"""Play Run by Nobody's wayin game end to end and write the one receipt.
 
 The program pitches one exact place to https://runbynobody.com/v1/wayin,
 answers the scout's question, and writes the returned `the_receipt` text,
